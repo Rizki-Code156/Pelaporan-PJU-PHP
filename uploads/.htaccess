@@ -1,0 +1,6 @@
+# Cegah eksekusi PHP di folder uploads
+<FilesMatch "\.php$">
+    Order Deny,Allow
+    Deny from all
+</FilesMatch>
+Options -Indexes
